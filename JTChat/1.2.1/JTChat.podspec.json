@@ -1,0 +1,54 @@
+{
+  "name": "JTChat",
+  "version": "1.2.1",
+  "summary": "精特聊天演示",
+  "description": "精特聊天演示初始化",
+  "homepage": "https://github.com/OCdes/JTChat",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "76515226@qq.com": "76515226@qq.com"
+  },
+  "source": {
+    "git": "git@github.com:OCdes/JTChat.git",
+    "tag": "1.2.1"
+  },
+  "libraries": [
+    "c++",
+    "c"
+  ],
+  "platforms": {
+    "ios": "15.0"
+  },
+  "source_files": "JTChat/Classes/**/*",
+  "swift_versions": [
+    "5.0"
+  ],
+  "resource_bundles": {
+    "JTChat": [
+      "JTChat/Assets/*"
+    ]
+  },
+  "static_framework": true,
+  "vendored_frameworks": "JTChat/Frameworks/libopencore-amrnb.xcframework",
+  "dependencies": {
+    "KeychainSwift": [],
+    "Moya": [],
+    "HandyJSON": [],
+    "IQKeyboardManagerSwift": [],
+    "RxSwift": [],
+    "RxCocoa": [],
+    "SnapKit": [],
+    "Kingfisher": [],
+    "YPImagePicker": [],
+    "MJRefresh": [],
+    "SVProgressHUD": [],
+    "DZNEmptyDataSet": [],
+    "ALQRCode": [],
+    "CocoaAsyncSocket": [],
+    "FMDB": []
+  },
+  "swift_version": "5.0"
+}
